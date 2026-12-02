@@ -24,6 +24,7 @@ angular
             $mdAriaProvider.disableWarnings();
 
             localStorageServiceProvider
+                .setPrefix('monarc.bo')
                 .setStorageType('localStorage');
 
             $breadcrumbProvider.setOptions({
